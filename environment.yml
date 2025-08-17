@@ -1,0 +1,19 @@
+name: radiogenomics
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - scipy
+  - pandas
+  - scikit-learn
+  - scikit-image
+  - nibabel
+  - matplotlib
+  - pytorch
+  - torchvision
+  - pytorch-lightning
+  - monai
+  - pyradiomics
+  - shap
+  - jupyterlab
